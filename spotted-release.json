@@ -1,6 +1,7 @@
 {
-  "source": "e079a3fa8f293274cb182d3a91c0b9004aaccfdd",
-  "workflow": 45114647293,
+  "source": "a36e36dcc246a3324ae0cd05a3cac67bf54b1db3",
+  "workflow": 45230981290,
   "scope": "static-public-only",
-  "preparedAt": "2026-11-23T04:59:35.045515+00:00"
+  "artifactOrigin": "local-build-of-verified-source",
+  "preparedAt": "2026-11-23T17:48:31.451842+00:00"
 }
