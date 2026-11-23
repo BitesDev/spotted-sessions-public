@@ -63,6 +63,11 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://spottedsessions.com/artistas/ro-munguia/</loc>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://spottedsessions.com/artistas/tililo/</loc>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
@@ -119,7 +124,7 @@
 </url>
 <url>
 <loc>https://spottedsessions.com/</loc>
-<lastmod>2026-11-22T18:26:57.800Z</lastmod>
+<lastmod>2026-11-23T03:23:44.196Z</lastmod>
 <changefreq>weekly</changefreq>
 <priority>1</priority>
 </url>
