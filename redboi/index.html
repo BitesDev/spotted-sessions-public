@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#270707">
+  <meta name="theme-color" content="#af1928">
   <title>Redboi · SPOTTED Sessions</title>
   <meta name="description" content="Redboi, DJ de rap entre Ciudad Juárez, Cuautitlán Izcalli y CDMX. Conoce al artista y solicita tu invitación para su sesión con Yell0w Yei.">
   <link rel="canonical" href="https://spottedsessions.com/redboi/">
@@ -12,15 +12,16 @@
   <meta property="og:title" content="Redboi · SPOTTED Sessions">
   <meta property="og:description" content="Redboi y Yell0w Yei en sesión. Martes 8 de diciembre en Ciudad de México.">
   <meta property="og:url" content="https://spottedsessions.com/redboi/">
-  <meta property="og:image" content="https://spottedsessions.com/redboi/assets/redboi-sesion.jpg">
+  <meta property="og:image" content="https://spottedsessions.com/redboi/assets/redboi-escena.jpg">
   <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Redboi con audífonos en cabina junto a su nombre sobre fondo carmín.">
+  <meta property="og:image:alt" content="Retrato de Redboi con audífonos en la portada carmín de SPOTTED Sessions.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/spotted-fav-32.png">
-  <link rel="preload" href="./assets/retrato-rojo.webp" as="image" type="image/webp">
+  <link rel="preload" href="./assets/redboi-primer-plano.webp" as="image" type="image/webp">
   <link rel="preload" href="./assets/instrument-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./experience.css?v=cabina-2">
-  <script type="module" src="./experience.js?v=cabina-2"></script>
+  <link rel="stylesheet" href="./experience.css?v=escena-3">
+  <script type="module" src="./experience.js?v=escena-3"></script>
+  <script type="module" src="./escena.js?v=escena-3"></script>
 </head>
 <body>
   <svg class="icon-definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="arrow-up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
@@ -31,20 +32,23 @@
   </header>
   <main id="contenido">
     <section class="hero" aria-labelledby="artista">
-      <div class="hero-photo">
-        <div class="portrait-camera">
-          <img class="portrait-poster" src="./assets/retrato-rojo.webp" alt="Redboi de perfil, concentrado en la mezcla, con audífonos y luz ámbar en el rostro." width="810" height="1100" fetchpriority="high">
+      <div class="stage">
+        <div class="portrait">
+          <img id="poster" src="./assets/redboi-primer-plano.webp" alt="Redboi de perfil, con audífonos y luz ámbar en el rostro." width="810" height="1100" fetchpriority="high">
+          <div id="scene" aria-hidden="true"></div>
+        </div>
+        <div class="cover">
+          <p class="cover-label">SPOTTED Sessions presenta</p>
+          <h1 id="artista" aria-label="Redboi"><span>Red</span><em>boi</em></h1>
+          <p class="byline">DJ de rap <span aria-hidden="true">/</span> Ciudad de México</p>
+        </div>
+        <div class="stage-foot">
+          <a class="cover-cta" href="/artistas/redboi/invitacion/">Solicitar invitación <span aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span></a>
+          <a class="line-link" href="#seleccion">Conocer a Redboi <svg class="arrow arrow-down" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+          <a class="session-line" href="#sesion"><time datetime="2026-12-08">08 DIC 2026</time><span>Redboi + Yell0w Yei</span></a>
         </div>
       </div>
-      <div class="cover">
-        <p class="cover-label">SPOTTED Sessions presenta</p>
-        <div class="nameplate"><h1 id="artista" aria-label="Redboi"><span class="red">Red</span><em>boi</em></h1></div>
-        <div class="cover-bottom"><p class="byline">DJ de rap <span aria-hidden="true">/</span> Ciudad de México</p><a class="cover-cta" href="/artistas/redboi/invitacion/">Solicitar invitación <span aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span></a></div>
-      </div>
     </section>
-    <a class="session-strip" href="#sesion">
-      <span class="strip-date"><time datetime="2026-12-08">08 DIC 2026</time></span><span class="strip-names">Redboi <i>+</i> Yell0w Yei</span><span class="strip-action"><span>Ver sesión</span> <b aria-hidden="true"><svg class="arrow arrow-down" aria-hidden="true"><use href="#arrow-up-right"/></svg></b></span>
-    </a>
     <section class="profile wrap" id="seleccion" aria-labelledby="perfil-title">
       <header><p class="kicker">Perfil</p><h2 id="perfil-title">De la frontera<br>a la <em>cabina.</em></h2></header>
       <a class="shot profile-photo" data-photo href="./assets/portada.webp" aria-label="Ampliar foto de Redboi con las manos en la tornamesa">
