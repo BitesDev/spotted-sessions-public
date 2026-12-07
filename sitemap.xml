@@ -11,6 +11,16 @@
 <priority>0.9</priority>
 </url>
 <url>
+<loc>https://spottedsessions.com/redboi/</loc>
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://spottedsessions.com/yell0w-yei/</loc>
+<changefreq>weekly</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
 <loc>https://spottedsessions.com/eugenia-chico/</loc>
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
@@ -159,7 +169,7 @@
 </url>
 <url>
 <loc>https://spottedsessions.com/</loc>
-<lastmod>2026-12-07T15:36:24.642Z</lastmod>
+<lastmod>2026-12-07T16:09:27.463Z</lastmod>
 <changefreq>weekly</changefreq>
 <priority>1</priority>
 </url>
