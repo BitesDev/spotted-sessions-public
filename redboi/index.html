@@ -19,8 +19,8 @@
   <link rel="icon" href="/spotted-fav-32.png">
   <link rel="preload" href="./assets/retrato-rojo.webp" as="image" type="image/webp">
   <link rel="preload" href="./assets/instrument-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./experience.css?v=retrato-1">
-  <script type="module" src="./experience.js?v=retrato-1"></script>
+  <link rel="stylesheet" href="./experience.css?v=cabina-2">
+  <script type="module" src="./experience.js?v=cabina-2"></script>
 </head>
 <body>
   <svg class="icon-definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="arrow-up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
@@ -31,7 +31,11 @@
   </header>
   <main id="contenido">
     <section class="hero" aria-labelledby="artista">
-      <div class="hero-photo"><img src="./assets/retrato-rojo.webp" alt="Redboi de perfil, concentrado en la mezcla, con audífonos y luz ámbar en el rostro." width="810" height="1100" fetchpriority="high"></div>
+      <div class="hero-photo">
+        <div class="portrait-camera">
+          <img class="portrait-poster" src="./assets/retrato-rojo.webp" alt="Redboi de perfil, concentrado en la mezcla, con audífonos y luz ámbar en el rostro." width="810" height="1100" fetchpriority="high">
+        </div>
+      </div>
       <div class="cover">
         <p class="cover-label">SPOTTED Sessions presenta</p>
         <div class="nameplate"><h1 id="artista" aria-label="Redboi"><span class="red">Red</span><em>boi</em></h1></div>
@@ -43,14 +47,17 @@
     </a>
     <section class="profile wrap" id="seleccion" aria-labelledby="perfil-title">
       <header><p class="kicker">Perfil</p><h2 id="perfil-title">De la frontera<br>a la <em>cabina.</em></h2></header>
+      <a class="shot profile-photo" data-photo href="./assets/portada.webp" aria-label="Ampliar foto de Redboi con las manos en la tornamesa">
+        <img src="./assets/portada.webp" alt="Redboi inclinado sobre la tornamesa, con las manos sobre un vinilo naranja." width="927" height="1390" loading="lazy" decoding="async">
+        <span class="expand" aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span>
+      </a>
       <div class="bio"><p>Redboi nació en Ciudad Juárez, creció en Cuautitlán Izcalli y hoy mezcla en la Ciudad de México. Antes de ponerse los audífonos, editaba RYRNA, una revista digital de rap.</p>
       <p>Su colección supera los 150 vinilos. En sus sets conviven el jazz rap, el rap británico y el trap con ediciones mexicanas que todavía no llegan al streaming.</p>
-      <div class="bio-links"><a href="/artistas/redboi/">Presskit <span aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span></a><a href="https://www.instagram.com/redbooiii/" target="_blank" rel="noopener noreferrer">@redbooiii <span aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span></a></div></div>
+      <nav class="bio-links" aria-label="Enlaces de Redboi"><a href="/artistas/redboi/">Presskit <span aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span></a><a href="https://www.instagram.com/redbooiii/" target="_blank" rel="noopener noreferrer">@redbooiii <span aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span></a></nav></div>
     </section>
     <section class="gallery wrap" id="fotos" aria-labelledby="fotos-title">
       <header class="gallery-head"><h2 id="fotos-title">En <em>vivo.</em></h2><p class="kicker">Archivo de Redboi</p></header>
       <div class="gallery-grid">
-        <a class="shot shot-one" data-photo href="./assets/portada.webp" aria-label="Ampliar foto de Redboi bajo luz roja"><img src="./assets/portada.webp" alt="Redboi frente a la mezcladora, con luz roja y azul en la pared." width="927" height="1390" loading="lazy"><span class="expand" aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span></a>
         <a class="shot shot-two" data-photo href="./assets/mezcla-nocturna.webp" aria-label="Ampliar foto de Redboi en la cabina al aire libre"><img src="./assets/mezcla-nocturna.webp" alt="Redboi con sudadera clara y audífonos al cuello en una cabina al aire libre." width="760" height="1350" loading="lazy"><span class="expand" aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span></a>
         <a class="shot shot-three" data-photo href="./assets/cabina.webp" aria-label="Ampliar foto de Redboi bajo el techo verde"><img src="./assets/cabina.webp" alt="Redboi lleva una playera negra estampada mientras mezcla bajo un techo verde." width="900" height="1600" loading="lazy"><span class="expand" aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span></a>
       </div>
