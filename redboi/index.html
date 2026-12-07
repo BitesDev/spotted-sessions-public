@@ -3,30 +3,65 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#171510">
+  <meta name="theme-color" content="#270707">
   <title>Redboi · SPOTTED Sessions</title>
-  <meta name="description" content="Redboi, DJ de rap. Una colección de vinilos entre Ciudad Juárez, Cuautitlán Izcalli y CDMX. Con Yell0w Yei en SPOTTED el 8 de diciembre de 2026.">
+  <meta name="description" content="Redboi, DJ de rap entre Ciudad Juárez, Cuautitlán Izcalli y CDMX. Conoce al artista y solicita tu invitación para su sesión con Yell0w Yei.">
   <link rel="canonical" href="https://spottedsessions.com/redboi/">
-  <meta property="og:type" content="website"><meta property="og:locale" content="es_MX">
-  <meta property="og:title" content="Redboi · SPOTTED Sessions"><meta property="og:description" content="Selección de rap, vinilo y cabina. Martes 8 de diciembre con Yell0w Yei.">
-  <meta property="og:url" content="https://spottedsessions.com/redboi/"><meta property="og:image" content="https://spottedsessions.com/redboi/assets/portada.webp"><meta property="og:image:alt" content="Redboi mezcla un vinilo en cabina.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="Redboi · SPOTTED Sessions">
+  <meta property="og:description" content="Redboi y Yell0w Yei en sesión. Martes 8 de diciembre en Ciudad de México.">
+  <meta property="og:url" content="https://spottedsessions.com/redboi/">
+  <meta property="og:image" content="https://spottedsessions.com/redboi/assets/redboi-sesion.jpg">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Redboi con audífonos en cabina junto a su nombre sobre fondo carmín.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="/spotted-fav-32.png"><link rel="preload" as="font" type="font/woff2" href="./assets/melodrama-light.woff2" crossorigin><link rel="stylesheet" href="./experience.css">
-  <script type="module" src="./experience.js"></script>
+  <link rel="icon" href="/spotted-fav-32.png">
+  <link rel="preload" href="./assets/retrato-rojo.webp" as="image" type="image/webp">
+  <link rel="preload" href="./assets/instrument-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./experience.css?v=retrato-1">
+  <script type="module" src="./experience.js?v=retrato-1"></script>
 </head>
 <body>
+  <svg class="icon-definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="arrow-up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
   <a class="skip" href="#contenido">Saltar al contenido</a>
-  <header class="masthead"><a href="/" aria-label="SPOTTED Sessions, inicio"><img src="./assets/spotted.svg" alt="SPOTTED Sessions" width="140" height="31"></a><nav aria-label="Navegación de Redboi"><a href="#seleccion">Selección</a><a href="#fotos">Fotos</a><a class="top-invite" href="/artistas/redboi/invitacion/">Invitación <span aria-hidden="true">↗</span></a></nav></header>
+  <header class="mast">
+    <div class="brand"><a class="logo-link" href="/" aria-label="SPOTTED Sessions, inicio"><img src="./assets/spotted.svg" width="150" height="40" alt="SPOTTED"></a><a class="directory" href="/artistas/">Artistas</a></div>
+    <nav aria-label="Navegación de Redboi"><a class="nav-section" href="#seleccion">Perfil</a><a class="nav-section" href="#fotos">Fotos</a><a class="nav-invite" href="/artistas/redboi/invitacion/">Invitación <span aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span></a></nav>
+  </header>
   <main id="contenido">
     <section class="hero" aria-labelledby="artista">
-      <div class="hero-visual"><img src="./assets/portada.webp" alt="Redboi mezcla un disco de vinilo con una mano sobre la tornamesa." fetchpriority="high" width="927" height="1390"></div>
-      <div class="hero-copy"><p class="eyebrow"><span class="signal" aria-hidden="true"></span> SPOTTED SESSIONS PRESENTA</p><h1 id="artista">Redboi</h1><p class="hero-sound">Rap para todo.</p><p class="hero-place">DJ de rap <span>/</span> Ciudad de México</p></div>
-      <div class="turntable" data-turntable aria-hidden="true"><div class="static-disc"></div><canvas aria-hidden="true"></canvas></div>
-      <div class="hero-bottom"><a href="#seleccion" class="scroll-link">Conoce su selección <span aria-hidden="true">↓</span></a><button class="motion" type="button" hidden aria-pressed="false">Pausar movimiento</button></div>
+      <div class="hero-photo"><img src="./assets/retrato-rojo.webp" alt="Redboi de perfil, concentrado en la mezcla, con audífonos y luz ámbar en el rostro." width="810" height="1100" fetchpriority="high"></div>
+      <div class="cover">
+        <p class="cover-label">SPOTTED Sessions presenta</p>
+        <div class="nameplate"><h1 id="artista" aria-label="Redboi"><span class="red">Red</span><em>boi</em></h1></div>
+        <div class="cover-bottom"><p class="byline">DJ de rap <span aria-hidden="true">/</span> Ciudad de México</p><a class="cover-cta" href="/artistas/redboi/invitacion/">Solicitar invitación <span aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span></a></div>
+      </div>
     </section>
-    <section class="selection" id="seleccion" aria-labelledby="seleccion-title"><div class="section-rule"><p class="eyebrow">EL SELECTOR</p><p class="eyebrow">VINILO / HÍBRIDO / DIGITAL</p></div><div class="selection-grid"><div class="selection-text"><h2 id="seleccion-title">De la frontera<br>a la <em>cabina.</em></h2><p>Redboi nació en Ciudad Juárez, creció en Cuautitlán Izcalli y hoy mezcla en la Ciudad de México. Antes de tocar, fue editor de RYRNA, una revista digital de rap.</p><p>Su colección pasó de los 150 vinilos. En sus sets caben el jazz rap, el rap británico, el trap y los tirajes locales que todavía no llegan al streaming.</p><a class="underlink" href="https://www.instagram.com/redbooiii/" target="_blank" rel="noopener noreferrer">@redbooiii en Instagram <span aria-hidden="true">↗</span></a></div><figure class="record-photo"><img src="./assets/coleccion.webp" alt="Redboi escucha un disco entre su colección de vinilos." loading="lazy" width="675" height="900"></figure></div></section>
-    <section class="gallery" id="fotos" aria-labelledby="fotos-title"><div class="section-rule"><p class="eyebrow">FOTOGRAFÍAS</p><p class="eyebrow">ARCHIVO DE REDBOI</p></div><h2 id="fotos-title">En <em>vivo.</em></h2><div class="gallery-grid"><figure><img src="./assets/cabina.webp" alt="Redboi en una cabina de DJ, con audífonos al cuello y la mano en la mezcladora." width="900" height="1350" loading="lazy"></figure><figure><img src="./assets/seleccion.webp" alt="Redboi sostiene un vinilo ante dos tornamesas." width="760" height="1350" loading="lazy"></figure><figure><img src="./assets/tornamesas.webp" alt="Redboi con un vinilo de etiqueta amarilla frente al público." width="810" height="1080" loading="lazy"></figure></div></section>
-    <section class="event" id="sesion" aria-labelledby="session-title"><div class="section-rule"><p class="eyebrow">LA SESIÓN</p><p class="eyebrow">SPOTTED / CDMX</p></div><div class="event-grid"><div><p class="date">Martes 8 de diciembre de 2026</p><h2 id="session-title">Redboi +<br><em>Yell0w Yei</em></h2></div><div class="event-info"><p>Una sesión de rap grabada con público en Ciudad de México.</p><p class="details">Horario por confirmar · Acceso 20+<br>Invitación sujeta a confirmación.</p><a class="cta" href="/artistas/redboi/invitacion/">Ver invitación <span aria-hidden="true">↗</span></a><a class="underlink" href="/sesiones/redboi-yell0w-yei/">Detalles de la sesión <span aria-hidden="true">↗</span></a></div></div></section>
+    <a class="session-strip" href="#sesion">
+      <span class="strip-date"><time datetime="2026-12-08">08 DIC 2026</time></span><span class="strip-names">Redboi <i>+</i> Yell0w Yei</span><span class="strip-action"><span>Ver sesión</span> <b aria-hidden="true"><svg class="arrow arrow-down" aria-hidden="true"><use href="#arrow-up-right"/></svg></b></span>
+    </a>
+    <section class="profile wrap" id="seleccion" aria-labelledby="perfil-title">
+      <header><p class="kicker">Perfil</p><h2 id="perfil-title">De la frontera<br>a la <em>cabina.</em></h2></header>
+      <div class="bio"><p>Redboi nació en Ciudad Juárez, creció en Cuautitlán Izcalli y hoy mezcla en la Ciudad de México. Antes de ponerse los audífonos, editaba RYRNA, una revista digital de rap.</p>
+      <p>Su colección supera los 150 vinilos. En sus sets conviven el jazz rap, el rap británico y el trap con ediciones mexicanas que todavía no llegan al streaming.</p>
+      <div class="bio-links"><a href="/artistas/redboi/">Presskit <span aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span></a><a href="https://www.instagram.com/redbooiii/" target="_blank" rel="noopener noreferrer">@redbooiii <span aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span></a></div></div>
+    </section>
+    <section class="gallery wrap" id="fotos" aria-labelledby="fotos-title">
+      <header class="gallery-head"><h2 id="fotos-title">En <em>vivo.</em></h2><p class="kicker">Archivo de Redboi</p></header>
+      <div class="gallery-grid">
+        <a class="shot shot-one" data-photo href="./assets/portada.webp" aria-label="Ampliar foto de Redboi bajo luz roja"><img src="./assets/portada.webp" alt="Redboi frente a la mezcladora, con luz roja y azul en la pared." width="927" height="1390" loading="lazy"><span class="expand" aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span></a>
+        <a class="shot shot-two" data-photo href="./assets/mezcla-nocturna.webp" aria-label="Ampliar foto de Redboi en la cabina al aire libre"><img src="./assets/mezcla-nocturna.webp" alt="Redboi con sudadera clara y audífonos al cuello en una cabina al aire libre." width="760" height="1350" loading="lazy"><span class="expand" aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span></a>
+        <a class="shot shot-three" data-photo href="./assets/cabina.webp" aria-label="Ampliar foto de Redboi bajo el techo verde"><img src="./assets/cabina.webp" alt="Redboi lleva una playera negra estampada mientras mezcla bajo un techo verde." width="900" height="1600" loading="lazy"><span class="expand" aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span></a>
+      </div>
+    </section>
+    <section class="event wrap" id="sesion" aria-labelledby="sesion-title">
+      <div><p class="kicker">La sesión</p><h2 id="sesion-title">Redboi <em>+</em><br><a href="/yell0w-yei/">Yell0w Yei</a></h2></div>
+      <div class="event-info"><p class="event-date"><time datetime="2026-12-08">Martes 8 de diciembre</time></p><p>Sesión grabada con público en Ciudad de México.<br>Acceso 20+ con invitación confirmada.</p>
+      <a class="cover-cta" href="/artistas/redboi/invitacion/">Solicitar invitación <span aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span></a><a class="details" href="/sesiones/redboi-yell0w-yei/">Detalles de la sesión <span aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span></a></div>
+    </section>
   </main>
-  <footer><a href="/" aria-label="Volver a SPOTTED Sessions"><img src="./assets/spotted.svg" width="128" height="30" alt="SPOTTED Sessions"></a><nav aria-label="Más de SPOTTED"><a href="/artistas/redboi/">Presskit</a><a href="/artistas/">Artistas</a><a href="https://www.instagram.com/redbooiii/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></nav></footer>
-</body></html>
+  <footer><a class="logo-link" href="/" aria-label="Volver a SPOTTED Sessions"><img src="./assets/spotted.svg" width="150" height="40" alt="SPOTTED"></a><a href="/artistas/">Todos los artistas <span aria-hidden="true"><svg class="arrow" aria-hidden="true"><use href="#arrow-up-right"/></svg></span></a></footer>
+  <dialog aria-label="Fotografías de Redboi"><div class="viewer"><div class="viewer-top"><span class="photo-count" aria-live="polite"></span><button type="button" class="close">Cerrar <span aria-hidden="true">×</span></button></div><img class="viewer-photo" alt=""><div class="viewer-controls"><button type="button" class="previous" aria-label="Foto anterior"><svg class="arrow arrow-left" aria-hidden="true"><use href="#arrow-up-right"/></svg></button><button type="button" class="next" aria-label="Foto siguiente"><svg class="arrow arrow-right" aria-hidden="true"><use href="#arrow-up-right"/></svg></button></div></div></dialog>
+</body>
+</html>
